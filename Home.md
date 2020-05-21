@@ -1,10 +1,8 @@
 # mini ISO ＆ live CD on Docker
-==================
 
 Welcome to the mini_ISO wiki !
 
 ## 目錄
-================
 
 *   [概述](#overview)
     *   [動機與目的](#Why)
