@@ -40,32 +40,44 @@ Directory
 <li>更改系統默認設置
 
 
-<h4 id="Why">系統要求</h4>
+<h3 id="Why">系統要求</h3>
 
-<h5 id="Install">安裝先決條件</h5>
+<h3 id="Install">安裝先決條件</h3>
 
-<h6 id="ISO">提取 CD .ISO 內容</h6>
 
-<h7 id="Desktop">解壓縮桌面系統</h7>
 
-<h8 id="chroot">準備 chroot</h8>
+<h2 id="base">獲取基本系統</h2>
 
-<h9 id="Customization">客制化</h9>
+<h3 id="ISO">提取 CD .ISO 內容</h3>
 
-<h10 id="Apt">Apt</h10>
+<h3 id="Desktop">解壓縮桌面系統</h3>
 
-<h11 id="limits">定制限制</h11>
+<h3 id="chroot">準備 chroot</h3>
 
-<h12 id="Advanced">高級定制</h12>
 
-<h13 id="Cleanup">清理</h13>
 
-<h14 id="image">製作CD映像</h14>
+<h2 id="Customization">客制化</h2>
 
-<h15 id="filesystem">組裝文件系統</h15>
+<h3 id="Apt">Apt</h3>
 
-<h16 id="Burning">刻錄映像</h16>
+<h3 id="limits">定制限制</h3>
 
-<h17 id="references">參考文獻</h17>
+<h3 id="Advanced">高級定制</h3>
+
+
+
+<h2 id="Cleanup">清理</h2>
+
+
+
+<h2 id="image">製作CD映像</h2>
+
+<h3 id="filesystem">組裝文件系統</h3>
+
+<h3 id="Burning">刻錄映像</h3>
+
+
+
+<h2 id="references">參考文獻</h2>
 
 - https://help.ubuntu.com/community/LiveCDCustomization
