@@ -40,7 +40,19 @@ Directory
 <li>更改系統默認設置
 
 
-<h3 id="Why">系統要求</h3>
+<h3 id="System">系統要求</h3>
+
+<li>至少3-5 GB的可用空間 </li>
+
+<li>至少512 MB RAM和1 GB交換空間（推薦）</li>
+
+<li>支持squashfs的Ubuntu內核（自Ubuntu 6.06起出現）</li>
+
+<li>QEMU / KVM，VirtualBox 或 VMware進行測試（可選）</li>
+
+<li>squashfs-tools，解壓縮並重新編譯“實時”文件系統 </li>
+
+<li>genisoimage，以編譯新的ISO映像 </li>
 
 <h3 id="Install">安裝先決條件</h3>
 
