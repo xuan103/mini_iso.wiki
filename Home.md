@@ -16,7 +16,7 @@ Welcome to the mini_ISO wiki !
     *   [預期成果](#results)
     *   [研究結論](#Conclusions)
 
-*   [參考文獻](#references)
+*   [參考文獻與網址](#references)
 
 * * *
 
@@ -43,6 +43,6 @@ Welcome to the mini_ISO wiki !
 
 
 
-<h2 id="references">參考文獻</h2>
+<h2 id="references">參考文獻與網址</h2>
 
 - https://help.ubuntu.com/community/LiveCDCustomization
