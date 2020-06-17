@@ -25,7 +25,7 @@ Welcome to the mini_ISO wiki !
 
 <h3 id="Why">動機與目的</h3>
 
-
+希望客制出最小且輕量級的系統並符合使用需求，利用Ubuntu官方提供教學加以實做，結合Docker的容器技術，達成可攜式輕量級客製化系統。
 
 <h2 id="method">方法與個案分析</h2>
 
